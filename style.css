@@ -1,0 +1,23 @@
+* {box-sizing: border-box;
+margin: 0;}
+
+.elemento{border: solid;}
+
+table{width: 100%;
+height: 100vh;}
+
+td {width: 5%;
+height: 8vh;}
+
+.gasesnobres {border:solid 2px;  background-color: #a5cbd8;}
+.metaisalcalinoterrosos {border:solid 2px; background-color: #ebdb00;}
+.metaisalcalinos {border:solid 2px; background-color: #f3b302;}
+.nãometais{border:solid 2px;background-color: #a1d344;}
+.lantanideos{border:solid 2px;background-color: #90e3e9;}
+.actinidios{border:solid 2px;background-color:#d8a9d2;}
+.metaisdetransicao{border:solid 2px;background-color: #e98b8b;}
+.halogenios{border:solid 2px;background-color: #70cbeb;}
+.semimetais{border:solid 2px;background-color: #4db8ad;}
+.outrosmetais{border:solid 2px;background-color: #a2c7d3;}
+
+.elemento:hover{scale: 1.2;}
